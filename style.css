@@ -1,0 +1,82 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    padding: 200px 20px;
+}
+
+/* TOP ICON BAR */
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+    background-color: black;
+    border-radius: 50px;
+    overflow: hidden;
+}
+
+.child img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+}
+
+/* BOTTOM BAR */
+.down {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* LEFT GREEN BAR */
+.down-1 {
+  background: green;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 21px 25px;   /* bigger height */
+  border-radius: 20px 0 0 20px;
+}
+.icons {
+    display: flex;
+    gap: 10px;
+}
+.down-1 span {
+  font-size: 20px;
+  font-weight: 700; /* stronger than normal bold */
+}
+.down-1 i {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+/* TEXT */
+span {
+    font-size: 18px;
+    font-weight: bold;
+    color: black;
+}
+
+/* RIGHT RED BAR */
+.down-2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: red;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 0 20px 20px 0;
+    font-weight: bold;
+}
+
+.down-2 i {
+    font-size: 24px;
+}
+.right-icons {
+  display: flex;
+  gap: 10px;
+}
+.down-1 i,
+.right-icons i {
+  font-size: 24px;
+}
